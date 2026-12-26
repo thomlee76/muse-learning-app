@@ -285,6 +285,7 @@ footer{padding:64px 20px 0;text-align:center}
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Muse 배우기">
 <meta name="theme-color" content="#0B1220">
+<link rel="manifest" href="manifest.json">
 </head>
 <body>
 <header>
@@ -2334,5 +2335,6 @@ document.getElementById("track").addEventListener("scroll",function(){
 var firstOpen=CARDS.findIndex(function(c){return !has(S.completed,"card:"+c.id);});
 if(firstOpen>0) scrollToCard(firstOpen,false);
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
 </body>
 </html>
