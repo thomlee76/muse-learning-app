@@ -1,4 +1,4 @@
-const CACHE = 'muse-learning-app-v3';
+const CACHE = 'muse-learning-app-v4';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
   './videos/card-01.mp4','./videos/card-02.mp4','./videos/card-03.mp4','./videos/card-04.mp4','./videos/card-05.mp4',
   './videos/card-06.mp4','./videos/card-07.mp4','./videos/card-08.mp4','./videos/card-09.mp4','./videos/card-10.mp4'];
